@@ -1,0 +1,186 @@
+/* ════════════════════════════
+   HOME – ABOUT SECTION
+════════════════════════════ */
+.about {
+  background: var(--bg-secondary);
+  padding: 90px 0;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+/* Profile photo */
+.about-left {
+  display: flex;
+  justify-content: center;
+}
+
+.profile-photo {
+  position: relative;
+  width: 220px;
+  height: 240px;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #141d2e, #0d1424);
+  border: 2px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-initials {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: var(--accent);
+  letter-spacing: 3px;
+}
+
+.profile-ring {
+  position: absolute;
+  inset: -8px;
+  border-radius: 26px;
+  border: 2px dashed rgba(201, 168, 76, 0.25);
+  pointer-events: none;
+}
+
+/* Right bio */
+.about-greeting {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  letter-spacing: 3px;
+  margin-bottom: 8px;
+}
+
+.about-name {
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 800;
+  color: var(--text-primary);
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+.about-role-wrap {
+  display: inline-flex;
+  margin-bottom: 24px;
+}
+
+.about-role {
+  font-size: 0.95rem;
+  color: var(--accent);
+  letter-spacing: 3px;
+  font-weight: 600;
+  padding-bottom: 8px;
+  border-bottom: 2px solid rgba(201, 168, 76, 0.4);
+}
+
+.about-bio {
+  color: var(--text-secondary);
+  font-size: 0.93rem;
+  line-height: 1.9;
+  margin-bottom: 28px;
+}
+
+/* Quick info grid */
+.about-quick-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 24px;
+  margin-bottom: 32px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.quick-info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.qi-label {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.qi-value {
+  font-size: 0.9rem;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.qi-value.available {
+  color: #22c55e;
+  font-weight: 600;
+}
+
+/* Actions row */
+.about-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* Resume download link */
+.resume-dl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--accent);
+  color: #0a0e1a;
+  padding: 12px 26px;
+  border-radius: 30px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.resume-dl-btn:hover {
+  background: var(--accent-hover);
+}
+
+/* View More button */
+.view-more-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.view-more-btn:hover {
+  background: var(--accent);
+  color: #0a0e1a;
+}
+
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .about-role-wrap,
+  .view-more-btn {
+    display: flex;
+    justify-content: center;
+  }
+
+  .about-quick-info {
+    text-align: left;
+  }
+}
